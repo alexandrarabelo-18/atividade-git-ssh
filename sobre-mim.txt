@@ -1,2 +1,3 @@
 Nome: Alexandra Rabelo.
 Aprendendo a configurar Git.
+Esta linha foi adicionada diretamente pelo GitHub em uma branch separada.
