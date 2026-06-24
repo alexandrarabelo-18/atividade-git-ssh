@@ -1,1 +1,2 @@
-Nome: Alexandra Rabelo
+Nome: Alexandra Rabelo.
+Aprendendo a configurar Git.
